@@ -1,0 +1,11 @@
+job_title,job_description,skills
+"Software Engineer","Develop and maintain backend services and APIs using Python and Flask. Work with databases and collaborate with frontend teams.","Python, Flask, REST APIs, SQL, Git"
+"Data Analyst","Analyze structured data to generate insights and dashboards. Work with SQL queries and Excel reports.","Python, SQL, Excel, Data Analysis, Pandas"
+"AI Intern","Assist in building and testing machine learning models. Perform data preprocessing and feature engineering.","Python, Machine Learning, Pandas, Numpy, Scikit-learn"
+"Frontend Developer","Build responsive user interfaces using modern JavaScript frameworks and ensure cross-browser compatibility.","HTML, CSS, JavaScript, React, UI Design"
+"Backend Developer","Design scalable server-side applications and manage databases.","Python, Django, SQL, REST APIs"
+"Cybersecurity Analyst","Monitor systems for security threats and analyze vulnerabilities.","Networking, Linux, Cybersecurity, Security Analysis"
+"Cloud Engineer","Deploy and manage applications on cloud platforms and ensure system reliability.","AWS, Cloud Computing, Docker, Linux"
+"DevOps Engineer","Automate deployment pipelines and manage CI/CD processes.","Docker, Kubernetes, CI/CD, Linux, Git"
+"Database Administrator","Manage and optimize relational databases and ensure data integrity.","SQL, Database Management, MySQL, PostgreSQL"
+"Full Stack Developer","Work on both frontend and backend components of web applications.","JavaScript, React, Node.js, SQL, Python"
