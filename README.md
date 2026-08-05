@@ -23,7 +23,7 @@ A modern, enterprise-ready AI recruitment and resume screening web application b
 - Preserves technical symbols (e.g. `+`, `#`, `.`, `-`) in the preprocessor so programming terms like `C++`, `C#`, and `.NET` match accurately.
 
 ### 4. SQLite Database Persistence
-- Implements structured local storage in `data/resume_matcher.db` with the following schema:
+- Implements structured local storage in `resume-matcher/data/resume_matcher.db` with the following schema:
   - **`users`**: Secure account registration and authentication with salted SHA-256 hashed passwords.
   - **`jobs`**: Titles, descriptions, skills, and source trackers.
   - **`resumes`**: Stores parsed resume metadata and content history.
@@ -31,7 +31,7 @@ A modern, enterprise-ready AI recruitment and resume screening web application b
 
 ### 5. Secure GCS Storage Flow
 - Uploads PDFs to Google Cloud Storage and retrieves secure V4 signed URLs with a 1-hour expiration.
-- If GCP credentials are not set up, it automatically falls back to local disk storage (`data/uploaded_resumes/`) rather than raising exceptions.
+- If GCP credentials are not set up, it automatically falls back to local disk storage (`resume-matcher/data/uploaded_resumes/`) rather than raising exceptions.
 
 ### 6. Premium UI Dashboard
 - A sleek, glassmorphic dark-mode user interface.
@@ -46,6 +46,7 @@ A modern, enterprise-ready AI recruitment and resume screening web application b
 
 ```
 📂 AI-Based-Resume-Screening-and-Job-Matching-Platform
+├── 📄 README.md                            # Main project documentation (this file)
 ├── 📂 .devcontainer
 │   └── 📄 devcontainer.json                # Pre-configured container environment
 └── 📂 resume-matcher
